@@ -1829,16 +1829,11 @@
     },
     {
       "date": "2026-12-14",
-<<<<<<< HEAD
-      "level": 3,
-      "count": 4
-=======
-      "level": 2,
-      "count": 3
->>>>>>> f0cb62535dd209ae61653dfb842dba03d4edf05d
+      "level": 4,
+      "count": 6
     }
   ],
-  "total": 22,
+  "total": 23,
   "current_streak": 2,
   "longest_streak": 2,
   "best_day": {

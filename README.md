@@ -8,10 +8,10 @@
 
 <table>
   <tr>
-    <td valign="middle">
+    <td valign="top">
       <img src="./ascii-portrait.svg" width="370" alt="Poornitha Yasas ASCII art" />
     </td>
-    <td valign="middle">
+    <td valign="top">
       <img src="./info-card.svg" width="490" alt="Poornitha Yasas system info" />
     </td>
   </tr>
@@ -25,7 +25,7 @@
 <!--            2. CINEMATIC HEADER                             -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:050508,35:1a0b2e,70:4a0e4e,100:7a1432&height=280&section=header&text=Poornitha%20Yasas&fontSize=62&fontColor=ffffff&fontAlignY=40&fontAlign=50&desc=IT%20%26%20Web%20Developer%20%E2%80%A2%20Software%20QA%20Engineer%20%E2%80%A2%20Automation%20Builder&descAlignY=62&descSize=16&descFontColor=FF6B6B&animation=fadeIn&stroke=C026D3&strokeWidth=1" alt="Poornitha Yasas Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:050508,35:1a0b2e,70:4a0e4e,100:7a1432&height=280&section=header&text=Poornitha%20Yasas&fontSize=62&fontColor=ffffff&fontAlignY=40&fontAlign=50&desc=IT%20%2B%20Web%20Developer%20%E2%80%A2%20Software%20QA%20Engineer%20%E2%80%A2%20Automation%20Builder&descAlignY=62&descSize=16&descFontColor=FF6B6B&animation=fadeIn&stroke=C026D3&strokeWidth=1" alt="Poornitha Yasas Banner" />
 
 <br/>
 

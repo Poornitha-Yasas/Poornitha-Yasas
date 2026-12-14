@@ -71,56 +71,56 @@
 <table border="0">
   <tr>
     <td align="center" width="50%">
-      <a href="https://poornithayasas.netlify.app" target="_blank">
-        <img src="./assets/cards/portfolio.svg" width="100%" alt="Developer Portfolio" />
-      </a>
-      <br/>
-      <b>Developer Portfolio</b> · <a href="https://github.com/Poornitha-Yasas/portfolio">Repo</a><br/>
-      <sub>Obsidian glass React portfolio with GSAP &amp; Lenis smooth scroll</sub>
-    </td>
-    <td align="center" width="50%">
       <a href="https://xnoteai.vercel.app" target="_blank">
         <img src="./assets/cards/xnoteai.svg" width="100%" alt="XnoteAI" />
       </a>
       <br/>
       <b>XnoteAI</b> · <a href="https://github.com/Poornitha-Yasas/XnoteAI">Repo</a><br/>
-      <sub>Interactive AI chatbot web application deployed on Vercel</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://net-merge.org" target="_blank">
-        <img src="./assets/cards/net-merge.svg" width="100%" alt="net-merge" />
-      </a>
-      <br/>
-      <b>net-merge</b> · <a href="https://github.com/Poornitha-Yasas/net-merge">Repo</a><br/>
-      <sub>Multi-connection load balancer in Go across Wi-Fi, Ethernet &amp; mobile</sub>
+      <sub>AI chat web app powered by Google Gemini, Appwrite &amp; React</sub>
     </td>
     <td align="center" width="50%">
       <a href="https://classireview.vercel.app" target="_blank">
-        <img src="./assets/cards/classi-reviews.svg" width="100%" alt="Classi-Reviews" />
+        <img src="./assets/cards/classi-reviews.svg" width="100%" alt="ClassiReview" />
       </a>
       <br/>
-      <b>Classi-Reviews</b> · <a href="https://github.com/Poornitha-Yasas/Classi-Reviews">Repo</a><br/>
-      <sub>Modern review &amp; discovery web app with modular SCSS styling</sub>
+      <b>ClassiReview</b> · <a href="https://github.com/Poornitha-Yasas/Classi-Reviews">Repo</a><br/>
+      <sub>Sri Lankan cinema AI research showcase with React, GSAP &amp; Lenis</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://weatherwebio.netlify.app" target="_blank">
+      <a href="https://github.com/Poornitha-Yasas/Veterinary_System_Webapp" target="_blank">
+        <img src="./assets/cards/veterinary-system.svg" width="100%" alt="Vet Hospital System" />
+      </a>
+      <br/>
+      <b>Vet Hospital System</b> · <a href="https://github.com/Poornitha-Yasas/Veterinary_System_Webapp">Repo</a><br/>
+      <sub>Full-stack veterinary hospital management platform in React, MUI &amp; Node.js</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Poornitha-Yasas/Food-Review-Web-Application" target="_blank">
+        <img src="./assets/cards/food-review.svg" width="100%" alt="Food Review Web App" />
+      </a>
+      <br/>
+      <b>Food Review Web App</b> · <a href="https://github.com/Poornitha-Yasas/Food-Review-Web-Application">Repo</a><br/>
+      <sub>Full-stack food review &amp; rating platform built with Spring Boot &amp; Angular</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/Poornitha-Yasas/Car-Rental-System" target="_blank">
+        <img src="./assets/cards/car-rental.svg" width="100%" alt="Car Rental System" />
+      </a>
+      <br/>
+      <b>Car Rental System</b> · <a href="https://github.com/Poornitha-Yasas/Car-Rental-System">Repo</a><br/>
+      <sub>Native Android car rental mobile app built with Java &amp; Firebase</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Poornitha-Yasas/weatherio" target="_blank">
         <img src="./assets/cards/weatherio.svg" width="100%" alt="Weatherio" />
       </a>
       <br/>
       <b>Weatherio</b> · <a href="https://github.com/Poornitha-Yasas/weatherio">Repo</a><br/>
       <sub>Real-time weather tracker with hourly &amp; multi-day forecasts</sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/Poornitha-Yasas/playwright" target="_blank">
-        <img src="./assets/cards/qa-automation.svg" width="100%" alt="QA Automation Suites" />
-      </a>
-      <br/>
-      <b>QA Automation Suites</b> · <a href="https://github.com/Poornitha-Yasas/Selenium_Learn">Selenium</a> · <a href="https://github.com/Poornitha-Yasas/TestNG">TestNG</a><br/>
-      <sub>End-to-end automated testing suites in Playwright, Selenium &amp; TestNG</sub>
     </td>
   </tr>
 </table>
@@ -144,7 +144,7 @@
 
 **Frontend &amp; UI**
 
-<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,sass,tailwind,vite&theme=dark&perline=8" alt="Frontend Stack" />
+<img src="https://skillicons.dev/icons?i=react,angular,js,ts,html,css,tailwind,vite&theme=dark&perline=8" alt="Frontend Stack" />
 
 </td>
 <td align="center" width="50%">
@@ -164,16 +164,23 @@
 <tr>
 <td align="center">
 
-**Languages &amp; Backend**
+**Backend, Mobile &amp; AI**
 
-<img src="https://skillicons.dev/icons?i=java,go,kotlin,nodejs,mysql,firebase&theme=dark&perline=6" alt="Languages and Backend" />
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,mysql,firebase,androidstudio&theme=dark&perline=6" alt="Backend and Mobile Stack" />
+<br/>
+<img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=09090f" alt="Gemini AI" />
+<img src="https://img.shields.io/badge/Appwrite-FD366E?style=for-the-badge&logo=appwrite&logoColor=white&labelColor=09090f" alt="Appwrite" />
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=09090f" alt="Android" />
 
 </td>
 <td align="center">
 
 **Tools &amp; Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,vercel,netlify&theme=dark&perline=6" alt="Tools and Platforms" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,vercel,gradle&theme=dark&perline=6" alt="Tools and Platforms" />
+<br/>
+<img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white&labelColor=09090f" alt="GSAP" />
+<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white&labelColor=09090f" alt="Framer Motion" />
 
 </td>
 </tr>
@@ -270,8 +277,8 @@
   <img src="https://img.shields.io/badge/Gmail-Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=09090f" alt="Gmail" />
 </a>
 &nbsp;
-<a href="https://poornithayasas.netlify.app" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-Live%20Site-C026D3?style=for-the-badge&logo=netlify&logoColor=white&labelColor=09090f" alt="Portfolio" />
+<a href="https://github.com/Poornitha-Yasas" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-Follow-4F46E5?style=for-the-badge&logo=github&logoColor=white&labelColor=09090f" alt="GitHub" />
 </a>
 
 <br/><br/>
@@ -287,29 +294,10 @@
 <a href="https://www.facebook.com/poornitha.yasas" target="_blank">
   <img src="https://img.shields.io/badge/Facebook-Poornitha-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=09090f" alt="Facebook" />
 </a>
-&nbsp;
-<a href="https://github.com/Poornitha-Yasas" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-Follow-4F46E5?style=for-the-badge&logo=github&logoColor=white&labelColor=09090f" alt="GitHub" />
-</a>
 
 <br/><br/>
 
-<table border="0" cellpadding="0" cellspacing="0">
-<tr>
-<td align="center" valign="middle" width="180">
-
-**Scan my Portfolio**
-
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https://poornithayasas.netlify.app&color=E879F9&bgcolor=09090f&margin=8" alt="Portfolio QR Code" width="140" />
-
-</td>
-<td align="center" valign="middle">
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3800&pause=1400&color=FF6B6B&background=00000000&center=true&vCenter=true&multiline=false&repeat=true&width=500&height=52&lines=Thanks+for+stopping+by%21;Let%27s+build+and+ship+quality+software+together.;Open+to+QA+%26+Web+Dev+opportunities." alt="Footer typing" />
-
-</td>
-</tr>
-</table>
 
 <br/>
 

@@ -27,11 +27,11 @@ FIELDS = [
     ("Host",     "Sri Lanka  |  SLST (UTC+5:30)"),
     ("Campus",   "SLIIT — Undergraduate"),
     ("Role",     "IT & Web Developer + Software QA"),
-    ("Frontend", "React · Vite · Tailwind · GSAP · JS/TS"),
+    ("Frontend", "React · Angular · Vite · Tailwind · GSAP"),
     ("Testing",  "Playwright · Selenium · TestNG · JMeter"),
-    ("Backend",  "Java · Go · Kotlin · REST APIs · Postman"),
-    ("Tools",    "Git · GitHub · VS Code · IntelliJ · Jira"),
-    ("Live",     "poornithayasas.netlify.app"),
+    ("Backend",  "Java · Spring Boot · Node.js · Appwrite"),
+    ("Platform", "Android · Firebase · Gemini AI · Vercel"),
+    ("Tools",    "Git · GitHub · Postman · IntelliJ · Jira"),
     ("LinkedIn", "linkedin.com/in/poornitha-yasas"),
     ("GitHub",   "github.com/Poornitha-Yasas"),
     ("Status",   "Available for Dev & QA Opportunities"),
@@ -175,7 +175,7 @@ def make_svg() -> str:
         elif idx < 4:
             key_color = "#FF6B6B"
             val_color = TEXT_MAIN
-        elif idx < 8:
+        elif idx < 9:
             key_color = FUCHSIA_LT
             val_color = TEXT_MAIN
         else:

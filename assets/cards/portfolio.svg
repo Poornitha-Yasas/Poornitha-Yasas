@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="195" viewBox="0 0 420 195">
+<defs>
+  <linearGradient id="top_portfolio" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#FF4D4D"/>
+    <stop offset="100%" stop-color="#C026D3"/>
+  </linearGradient>
+  <radialGradient id="glow_portfolio" cx="92%" cy="8%" r="65%">
+    <stop offset="0%" stop-color="#FF4D4D" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#09090f" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="bdr_portfolio" x1="0" y1="0" x2="420" y2="195" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#FF4D4D" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#C026D3" stop-opacity="0.35"/>
+  </linearGradient>
+</defs>
+<rect width="420" height="195" rx="12" fill="#09090f"/>
+<rect width="420" height="195" rx="12" fill="url(#glow_portfolio)"/>
+<rect x="0.75" y="0.75" width="418.5" height="193.5" rx="11.5" fill="none" stroke="url(#bdr_portfolio)" stroke-width="1"/>
+<rect x="20" y="0.75" width="380" height="2.5" rx="1.25" fill="url(#top_portfolio)"/>
+<rect x="22" y="20" width="106" height="20" rx="10" fill="#11111d" stroke="#FF4D4D" stroke-opacity="0.45" stroke-width="1"/>
+<text x="75.2" y="33.5" text-anchor="middle" font-family='"Courier New", Courier, monospace' font-size="9.5" font-weight="bold" fill="#FF6B6B">WEB PORTFOLIO</text>
+<rect x="316" y="20" width="82" height="20" rx="10" fill="#11111d" stroke="#34D399" stroke-opacity="0.4" stroke-width="1"/>
+<circle cx="326" cy="30" r="3" fill="#34D399"/>
+<text x="334" y="33.5" font-family='"Courier New", Courier, monospace' font-size="9.5" font-weight="bold" fill="#34D399">LIVE SITE</text>
+<text x="22" y="72" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="21" font-weight="700" fill="#fafafa">Developer Portfolio</text>
+<text x="22" y="96" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12.5" fill="#a1a1aa">Obsidian glass personal portfolio with GSAP ScrollTrigger,</text>
+<text x="22" y="114" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12.5" fill="#a1a1aa">Lenis frame-locked smooth scroll, and live GitHub metrics.</text>
+<rect x="22" y="132" width="53" height="22" rx="6" fill="#161626" stroke="#2c2c44" stroke-width="1"/><text x="48.5" y="146.5" text-anchor="middle" font-family='"Courier New", Courier, monospace' font-size="10.5" fill="#d4d4d8">React</text>
+<rect x="82" y="132" width="102" height="22" rx="6" fill="#161626" stroke="#2c2c44" stroke-width="1"/><text x="133.0" y="146.5" text-anchor="middle" font-family='"Courier New", Courier, monospace' font-size="10.5" fill="#d4d4d8">Tailwind CSS</text>
+<rect x="191" y="132" width="48" height="22" rx="6" fill="#161626" stroke="#2c2c44" stroke-width="1"/><text x="215.0" y="146.5" text-anchor="middle" font-family='"Courier New", Courier, monospace' font-size="10.5" fill="#d4d4d8">GSAP</text>
+<rect x="246" y="132" width="53" height="22" rx="6" fill="#161626" stroke="#2c2c44" stroke-width="1"/><text x="272.5" y="146.5" text-anchor="middle" font-family='"Courier New", Courier, monospace' font-size="10.5" fill="#d4d4d8">Lenis</text>
+<line x1="22" y1="166" x2="398" y2="166" stroke="#1e1e30" stroke-width="1"/>
+<text x="22" y="183" font-family='"Courier New", Courier, monospace' font-size="10.5" fill="#71717a">poornithayasas.netlify.app</text>
+<text x="398" y="183" text-anchor="end" font-family='"Courier New", Courier, monospace' font-size="10.5" font-weight="bold" fill="#FF6B6B">VIEW -&gt;</text>
+</svg>

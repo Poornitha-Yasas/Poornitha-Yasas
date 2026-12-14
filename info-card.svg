@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="384" viewBox="0 0 490 384">
+<defs>
+  <linearGradient id="cardBorder" x1="0" y1="0" x2="490" y2="384" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#FF4D4D" stop-opacity="0.7"/>
+    <stop offset="50%" stop-color="#C026D3" stop-opacity="0.7"/>
+    <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.7"/>
+  </linearGradient>
+  <linearGradient id="topBar" x1="0" y1="0" x2="490" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#FF4D4D"/>
+    <stop offset="50%" stop-color="#C026D3"/>
+    <stop offset="100%" stop-color="#4F46E5"/>
+  </linearGradient>
+  <linearGradient id="titleGrad" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#FF6B6B"/>
+    <stop offset="55%" stop-color="#E879F9"/>
+    <stop offset="100%" stop-color="#818CF8"/>
+  </linearGradient>
+</defs>
+<style>
+@keyframes fin { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+.live-dot { animation: pulse 2.2s ease-in-out infinite; }
+.l0 { animation: fin 0.4s 0.00s both; }
+.l1 { animation: fin 0.4s 0.07s both; }
+.l2 { animation: fin 0.4s 0.13s both; }
+.l3 { animation: fin 0.4s 0.20s both; }
+.l4 { animation: fin 0.4s 0.26s both; }
+.l5 { animation: fin 0.4s 0.33s both; }
+.l6 { animation: fin 0.4s 0.39s both; }
+.l7 { animation: fin 0.4s 0.46s both; }
+.l8 { animation: fin 0.4s 0.52s both; }
+.l9 { animation: fin 0.4s 0.58s both; }
+.l10 { animation: fin 0.4s 0.65s both; }
+.l11 { animation: fin 0.4s 0.72s both; }
+.l12 { animation: fin 0.4s 0.78s both; }
+.l13 { animation: fin 0.4s 0.84s both; }
+.l14 { animation: fin 0.4s 0.91s both; }
+</style>
+<rect width="490" height="384" fill="#09090f" rx="10"/>
+<rect x="0.75" y="0.75" width="488.5" height="382.5" fill="none" stroke="url(#cardBorder)" stroke-width="1" rx="9.5"/>
+<rect x="1" y="1" width="488" height="38" fill="#11111d" rx="9"/>
+<rect x="1" y="28" width="488" height="11" fill="#11111d"/>
+<line x1="1" y1="38" x2="489" y2="38" stroke="#232338" stroke-width="1"/>
+<rect x="18" y="0.5" width="454" height="2" fill="url(#topBar)" rx="1"/>
+<circle cx="18" cy="19" r="4.5" fill="#ff5f56" opacity="0.88"/>
+<circle cx="33" cy="19" r="4.5" fill="#ffbd2e" opacity="0.88"/>
+<circle cx="48" cy="19" r="4.5" fill="#27c93f" opacity="0.88"/>
+<text x="66" y="23" font-family='"Courier New", Courier, monospace' font-size="12px" font-weight="bold" fill="url(#titleGrad)">poornitha@dev</text>
+<text x="168" y="23" font-family='"Courier New", Courier, monospace' font-size="11px" fill="#71717a">~ neofetch --profile</text>
+<circle class="live-dot" cx="406" cy="19" r="3.5" fill="#34D399"/>
+<text x="416" y="22.5" font-family='"Courier New", Courier, monospace' font-size="10px" font-weight="bold" fill="#34D399">AVAILABLE</text>
+<text class="l0" opacity="0" x="20" y="60" font-family='"Courier New", Courier, monospace' font-size="12px" xml:space="preserve"><tspan font-weight="bold" fill="#FF4D4D">poornitha</tspan><tspan fill="#71717a">@</tspan><tspan font-weight="bold" fill="#818CF8">sliit-dev</tspan><tspan fill="#71717a">  //  </tspan><tspan fill="#E879F9">IT · Web · Software QA</tspan></text>
+<text class="l1" opacity="0" x="20" y="77" font-family='"Courier New", Courier, monospace' font-size="11px" fill="#3f3f58">────────────────────────────────────────────────────</text>
+<text class="l2" opacity="0" x="20" y="98" font-family='"Courier New", Courier, monospace' font-size="12px" xml:space="preserve"><tspan font-weight="bold" fill="#FF6B6B">OS      </tspan><tspan fill="#3f3f58"> : </tspan><tspan fill="#e4e4e7">PoornithaOS v2026 // Obsidian</tspan></text>
+<text class="l3" opacity="0" x="20" y="119" font-family='"Courier New", Courier, monospace' font-size="12px" xml:space="preserve"><tspan font-weight="bold" fill="#FF6B6B">Host    </tspan><tspan fill="#3f3f58"> : </tspan><tspan fill="#e4e4e7">Sri Lanka  |  SLST (UTC+5:30)</tspan></text>
+<text class="l4" opacity="0" x="20" y="140" font-family='"Courier New", Courier, monospace' font-size="12px" xml:space="preserve"><tspan font-weight="bold" fill="#FF6B6B">Campus  </tspan><tspan fill="#3f3f58"> : </tspan><tspan fill="#e4e4e7">SLIIT — Undergraduate</tspan></text>
+<text class="l5" opacity="0" x="20" y="161" font-family='"Courier New", Courier, monospace' font-size="12px" xml:space="preserve"><tspan font-weight="bold" fill="#FF6B6B">Role    </tspan><tspan fill="#3f3f58"> : </tspan><tspan fill="#e4e4e7">IT &amp; Web Developer + Software QA</tspan></text>
+<text class="l6" opacity="0" x="20" y="182" font-family='"Courier New", Courier, monospace' font-size="12px" xml:space="preserve"><tspan font-weight="bold" fill="#E879F9">Frontend</tspan><tspan fill="#3f3f58"> : </tspan><tspan fill="#e4e4e7">React · Vite · Tailwind · GSAP · JS/TS</tspan></text>
+<text class="l7" opacity="0" x="20" y="203" font-family='"Courier New", Courier, monospace' font-size="12px" xml:space="preserve"><tspan font-weight="bold" fill="#E879F9">Testing </tspan><tspan fill="#3f3f58"> : </tspan><tspan fill="#e4e4e7">Playwright · Selenium · TestNG · JMeter</tspan></text>
+<text class="l8" opacity="0" x="20" y="224" font-family='"Courier New", Courier, monospace' font-size="12px" xml:space="preserve"><tspan font-weight="bold" fill="#E879F9">Backend </tspan><tspan fill="#3f3f58"> : </tspan><tspan fill="#e4e4e7">Java · Go · Kotlin · REST APIs · Postman</tspan></text>
+<text class="l9" opacity="0" x="20" y="245" font-family='"Courier New", Courier, monospace' font-size="12px" xml:space="preserve"><tspan font-weight="bold" fill="#E879F9">Tools   </tspan><tspan fill="#3f3f58"> : </tspan><tspan fill="#e4e4e7">Git · GitHub · VS Code · IntelliJ · Jira</tspan></text>
+<text class="l10" opacity="0" x="20" y="266" font-family='"Courier New", Courier, monospace' font-size="12px" xml:space="preserve"><tspan font-weight="bold" fill="#818CF8">Live    </tspan><tspan fill="#3f3f58"> : </tspan><tspan fill="#e4e4e7">poornithayasas.netlify.app</tspan></text>
+<text class="l11" opacity="0" x="20" y="287" font-family='"Courier New", Courier, monospace' font-size="12px" xml:space="preserve"><tspan font-weight="bold" fill="#818CF8">LinkedIn</tspan><tspan fill="#3f3f58"> : </tspan><tspan fill="#e4e4e7">linkedin.com/in/poornitha-yasas</tspan></text>
+<text class="l12" opacity="0" x="20" y="308" font-family='"Courier New", Courier, monospace' font-size="12px" xml:space="preserve"><tspan font-weight="bold" fill="#818CF8">GitHub  </tspan><tspan fill="#3f3f58"> : </tspan><tspan fill="#e4e4e7">github.com/Poornitha-Yasas</tspan></text>
+<text class="l13" opacity="0" x="20" y="329" font-family='"Courier New", Courier, monospace' font-size="12px" xml:space="preserve"><tspan font-weight="bold" fill="#34D399">Status  </tspan><tspan fill="#3f3f58"> : </tspan><tspan fill="#34D399">Available for Dev &amp; QA Opportunities</tspan></text>
+<g class="l14" opacity="0">
+  <rect x="20" y="358" width="20" height="10" rx="2.5" fill="#FF4D4D"/>
+  <rect x="46" y="358" width="20" height="10" rx="2.5" fill="#F43F5E"/>
+  <rect x="72" y="358" width="20" height="10" rx="2.5" fill="#E879F9"/>
+  <rect x="98" y="358" width="20" height="10" rx="2.5" fill="#C026D3"/>
+  <rect x="124" y="358" width="20" height="10" rx="2.5" fill="#8B5CF6"/>
+  <rect x="150" y="358" width="20" height="10" rx="2.5" fill="#4F46E5"/>
+  <rect x="176" y="358" width="20" height="10" rx="2.5" fill="#34D399"/>
+  <rect x="202" y="358" width="20" height="10" rx="2.5" fill="#E4E4E7"/>
+  <text x="470" y="367" text-anchor="end" font-family='"Courier New", Courier, monospace' font-size="10px" fill="#71717a">build · test · ship</text>
+</g>
+</svg>

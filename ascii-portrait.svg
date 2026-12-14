@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="419" height="399" viewBox="0 0 419 399">
+<defs>
+  <linearGradient id="brandBorder" x1="0" y1="0" x2="419" y2="399" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#FF4D4D" stop-opacity="0.7"/>
+    <stop offset="50%" stop-color="#C026D3" stop-opacity="0.7"/>
+    <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.7"/>
+  </linearGradient>
+  <linearGradient id="brandBar" x1="0" y1="0" x2="419" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#FF4D4D"/>
+    <stop offset="50%" stop-color="#C026D3"/>
+    <stop offset="100%" stop-color="#4F46E5"/>
+  </linearGradient>
+  <linearGradient id="brandText" x1="0" y1="30" x2="419" y2="399" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#FF6B6B"/>
+    <stop offset="52%" stop-color="#E879F9"/>
+    <stop offset="100%" stop-color="#818CF8"/>
+  </linearGradient>
+  <clipPath id="r0"><rect x="14" y="30.0" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="0.000s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r1"><rect x="14" y="41.2" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="0.077s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r2"><rect x="14" y="52.4" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="0.155s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r3"><rect x="14" y="63.6" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="0.232s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r4"><rect x="14" y="74.8" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="0.310s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r5"><rect x="14" y="86.0" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="0.387s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r6"><rect x="14" y="97.2" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="0.465s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r7"><rect x="14" y="108.4" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="0.542s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r8"><rect x="14" y="119.6" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="0.619s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r9"><rect x="14" y="130.8" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="0.697s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r10"><rect x="14" y="142.0" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="0.774s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r11"><rect x="14" y="153.2" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="0.852s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r12"><rect x="14" y="164.4" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="0.929s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r13"><rect x="14" y="175.6" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="1.006s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r14"><rect x="14" y="186.8" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="1.084s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r15"><rect x="14" y="198.0" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="1.161s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r16"><rect x="14" y="209.2" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="1.239s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r17"><rect x="14" y="220.4" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="1.316s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r18"><rect x="14" y="231.6" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="1.394s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r19"><rect x="14" y="242.8" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="1.471s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r20"><rect x="14" y="254.0" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="1.548s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r21"><rect x="14" y="265.2" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="1.626s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r22"><rect x="14" y="276.4" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="1.703s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r23"><rect x="14" y="287.6" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="1.781s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r24"><rect x="14" y="298.8" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="1.858s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r25"><rect x="14" y="310.0" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="1.935s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r26"><rect x="14" y="321.2" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="2.013s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r27"><rect x="14" y="332.4" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="2.090s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r28"><rect x="14" y="343.6" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="2.168s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r29"><rect x="14" y="354.8" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="2.245s" fill="freeze"/></rect></clipPath>
+  <clipPath id="r30"><rect x="14" y="366.0" width="0" height="12.2"><animate attributeName="width" from="0" to="395.0" dur="0.12s" begin="2.323s" fill="freeze"/></rect></clipPath>
+</defs>
+<style>
+text.art { font-family: "Courier New", Courier, monospace; font-size: 9.5px; fill: url(#brandText); }
+text.ui { font-family: "Courier New", Courier, monospace; }
+@keyframes fin { from { opacity: 0; } to { opacity: 1; } }
+.row { animation: fin 0.3s ease-out both; }
+.r0 { animation-delay: 0.000s; }
+.r1 { animation-delay: 0.077s; }
+.r2 { animation-delay: 0.155s; }
+.r3 { animation-delay: 0.232s; }
+.r4 { animation-delay: 0.310s; }
+.r5 { animation-delay: 0.387s; }
+.r6 { animation-delay: 0.465s; }
+.r7 { animation-delay: 0.542s; }
+.r8 { animation-delay: 0.619s; }
+.r9 { animation-delay: 0.697s; }
+.r10 { animation-delay: 0.774s; }
+.r11 { animation-delay: 0.852s; }
+.r12 { animation-delay: 0.929s; }
+.r13 { animation-delay: 1.006s; }
+.r14 { animation-delay: 1.084s; }
+.r15 { animation-delay: 1.161s; }
+.r16 { animation-delay: 1.239s; }
+.r17 { animation-delay: 1.316s; }
+.r18 { animation-delay: 1.394s; }
+.r19 { animation-delay: 1.471s; }
+.r20 { animation-delay: 1.548s; }
+.r21 { animation-delay: 1.626s; }
+.r22 { animation-delay: 1.703s; }
+.r23 { animation-delay: 1.781s; }
+.r24 { animation-delay: 1.858s; }
+.r25 { animation-delay: 1.935s; }
+.r26 { animation-delay: 2.013s; }
+.r27 { animation-delay: 2.090s; }
+.r28 { animation-delay: 2.168s; }
+.r29 { animation-delay: 2.245s; }
+.r30 { animation-delay: 2.323s; }
+</style>
+<rect width="419" height="399" fill="#09090f" rx="10"/>
+<rect x="0.75" y="0.75" width="417.5" height="397.7" fill="none" stroke="url(#brandBorder)" stroke-width="1" rx="9.5"/>
+<rect x="16" y="0.5" width="387" height="2" fill="url(#brandBar)" rx="1"/>
+<circle cx="16" cy="16" r="3" fill="#FF4D4D" opacity="0.8"/>
+<circle cx="27" cy="16" r="3" fill="#C026D3" opacity="0.8"/>
+<circle cx="38" cy="16" r="3" fill="#4F46E5" opacity="0.8"/>
+<text class="ui" x="405" y="19" text-anchor="end" font-size="10" fill="#71717a">poornitha // brand.ascii</text>
+<line x1="12" y1="28" x2="407" y2="28" stroke="#26263a" stroke-width="1"/>
+<text class="art row r0" x="14" y="41.2" xml:space="preserve" clip-path="url(#r0)">                                                                    </text>
+<text class="art row r1" x="14" y="52.4" xml:space="preserve" clip-path="url(#r1)">    .                                                          .    </text>
+<text class="art row r2" x="14" y="63.6" xml:space="preserve" clip-path="url(#r2)">   .:                                                          :.   </text>
+<text class="art row r3" x="14" y="74.8" xml:space="preserve" clip-path="url(#r3)">                                                                    </text>
+<text class="art row r4" x="14" y="86.0" xml:space="preserve" clip-path="url(#r4)">                                                                    </text>
+<text class="art row r5" x="14" y="97.2" xml:space="preserve" clip-path="url(#r5)">                     -===-                                          </text>
+<text class="art row r6" x="14" y="108.4" xml:space="preserve" clip-path="url(#r6)">                     +%%%%#=                                        </text>
+<text class="art row r7" x="14" y="119.6" xml:space="preserve" clip-path="url(#r7)">                     +%%%%%%#=                                      </text>
+<text class="art row r8" x="14" y="130.8" xml:space="preserve" clip-path="url(#r8)">              .      +%%%%%%%%#=                     .              </text>
+<text class="art row r9" x="14" y="142.0" xml:space="preserve" clip-path="url(#r9)">             .       +%%%*-*%%%%#+.      =%%%%#       .             </text>
+<text class="art row r10" x="14" y="153.2" xml:space="preserve" clip-path="url(#r10)">            .        +%%%+..-*%%%%#    =%@@@@@#        .            </text>
+<text class="art row r11" x="14" y="164.4" xml:space="preserve" clip-path="url(#r11)">            .        +%%%+....-%%%%  =%@@@@@@@#                     </text>
+<text class="art row r12" x="14" y="175.6" xml:space="preserve" clip-path="url(#r12)">           .         +%%%+....-%%##+%@@@%**@@@#         .           </text>
+<text class="art row r13" x="14" y="186.8" xml:space="preserve" clip-path="url(#r13)">           .         +%%%+....+#****#%%*:.+@@@#         .           </text>
+<text class="art row r14" x="14" y="198.0" xml:space="preserve" clip-path="url(#r14)">           .         +%%%+.:+#%#****#*:...+@@@#         .           </text>
+<text class="art row r15" x="14" y="209.2" xml:space="preserve" clip-path="url(#r15)">           .         +%%%*+#%%%#=#%%@=....+@@@#         .           </text>
+<text class="art row r16" x="14" y="220.4" xml:space="preserve" clip-path="url(#r16)">            .        +%%%%%%%#=  %@@@+:...+@@@#                     </text>
+<text class="art row r17" x="14" y="231.6" xml:space="preserve" clip-path="url(#r17)">            .        +%%%%%#=    #@@@@#=:.+@@@#        .            </text>
+<text class="art row r18" x="14" y="242.8" xml:space="preserve" clip-path="url(#r18)">             .       +%%%#=       =%@@@@#=+@@@#       .             </text>
+<text class="art row r19" x="14" y="254.0" xml:space="preserve" clip-path="url(#r19)">              .                     =%@@@@%@@@#      .              </text>
+<text class="art row r20" x="14" y="265.2" xml:space="preserve" clip-path="url(#r20)">                                      =%@@@@@@#                     </text>
+<text class="art row r21" x="14" y="276.4" xml:space="preserve" clip-path="url(#r21)">                                        =#@@@@#                     </text>
+<text class="art row r22" x="14" y="287.6" xml:space="preserve" clip-path="url(#r22)">                                          -====                     </text>
+<text class="art row r23" x="14" y="298.8" xml:space="preserve" clip-path="url(#r23)">                                                                    </text>
+<text class="art row r24" x="14" y="310.0" xml:space="preserve" clip-path="url(#r24)">                                                                    </text>
+<text class="art row r25" x="14" y="321.2" xml:space="preserve" clip-path="url(#r25)">                                                                    </text>
+<text class="art row r26" x="14" y="332.4" xml:space="preserve" clip-path="url(#r26)">    .                                                          ..   </text>
+<text class="art row r27" x="14" y="343.6" xml:space="preserve" clip-path="url(#r27)">   .:                                                          :.   </text>
+<text class="art row r28" x="14" y="354.8" xml:space="preserve" clip-path="url(#r28)">                                                                    </text>
+<text class="art row r29" x="14" y="366.0" xml:space="preserve" clip-path="url(#r29)">                                                                    </text>
+<text class="art row r30" x="14" y="377.2" xml:space="preserve" clip-path="url(#r30)">                                                                    </text>
+<text class="ui" x="210" y="391" text-anchor="middle" font-size="9.5" fill="#71717a">POORNITHA YASAS  ·  DEV &amp; QA</text>
+</svg>

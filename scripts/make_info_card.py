@@ -25,7 +25,7 @@ DIVIDER = "\u2500" * 52
 FIELDS = [
     ("OS",       "PoornithaOS v2026 // Obsidian"),
     ("Host",     "Sri Lanka  |  SLST (UTC+5:30)"),
-    ("Campus",   "SLIIT — Undergraduate"),
+    ("Alumni",   "SLIIT Graduate"),
     ("Role",     "IT & Web Developer + Software QA"),
     ("Frontend", "React · Angular · Vite · Tailwind · GSAP"),
     ("Testing",  "Playwright · Selenium · TestNG · JMeter"),

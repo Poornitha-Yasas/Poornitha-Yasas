@@ -4,8 +4,6 @@
 <!--            1. LIVE TERMINAL — NEOFETCH                     -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
-<h3><code>poornitha.dev // system profile</code></h3>
-
 <table>
   <tr>
     <td valign="top">
@@ -25,7 +23,7 @@
 <!--            2. CINEMATIC HEADER                             -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:050508,35:1a0b2e,70:4a0e4e,100:7a1432&height=280&section=header&text=Poornitha%20Yasas&fontSize=62&fontColor=ffffff&fontAlignY=40&fontAlign=50&desc=IT%20%2B%20Web%20Developer%20%E2%80%A2%20Software%20QA%20Engineer%20%E2%80%A2%20Automation%20Builder&descAlignY=62&descSize=16&descFontColor=FF6B6B&animation=fadeIn&stroke=C026D3&strokeWidth=1" alt="Poornitha Yasas Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:050508,35:1a0b2e,70:4a0e4e,100:7a1432&height=280&section=header&text=Poornitha%20Yasas&fontSize=62&fontColor=ffffff&fontAlignY=40&fontAlign=50&desc=IT%20%2B%20Web%20Developer%20%E2%80%A2%20Software%20QA%20Engineer&descAlignY=62&descSize=16&descFontColor=FF6B6B&animation=fadeIn&stroke=C026D3&strokeWidth=1" alt="Poornitha Yasas Banner" />
 
 <br/>
 
@@ -35,11 +33,11 @@
 &nbsp;
 <img src="https://img.shields.io/badge/BASED-Sri%20Lanka-FF4D4D?style=for-the-badge&labelColor=09090f" alt="Based in Sri Lanka" />
 &nbsp;
-<img src="https://img.shields.io/badge/CAMPUS-SLIIT-4F46E5?style=for-the-badge&labelColor=09090f" alt="SLIIT Undergraduate" />
+<img src="https://img.shields.io/badge/GRADUATE-SLIIT-4F46E5?style=for-the-badge&labelColor=09090f" alt="SLIIT Graduate" />
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3000&pause=1000&color=E879F9&background=00000000&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=50&lines=Building+modern+React+%26+responsive+web+applications;Automating+end-to-end+QA+with+Playwright+%26+Selenium;SLIIT+Undergraduate+%7C+IT%2C+Web+Dev+%26+Software+Testing;Build+it+clean.+Test+it+thoroughly.+Ship+with+confidence." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3000&pause=1000&color=E879F9&background=00000000&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=50&lines=Building+modern+React+%26+responsive+web+applications;Automating+end-to-end+QA+with+Playwright+%26+Selenium;SLIIT+Graduate+%7C+IT%2C+Web+Dev+%26+Software+Testing;Build+it+clean.+Test+it+thoroughly.+Ship+with+confidence." alt="Typing SVG" />
 
 <br/><br/>
 

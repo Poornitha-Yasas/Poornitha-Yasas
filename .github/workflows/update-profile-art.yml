@@ -1,16 +1,13 @@
 name: Refresh contribution heatmap
 
-# Runs daily at 00:45 UTC (06:15 AM SLST), on manual trigger, and on pushes to main.
+# Runs every 6 hours (at :17 to avoid peak-hour delays), on manual trigger, and on pushes to main.
+# Bot commits include [skip ci] so this never loops.
 "on":
   schedule:
-    - cron: "45 0 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths:
-      - "scripts/fetch_contributions.py"
-      - "scripts/render_heatmap_svg.py"
-      - ".github/workflows/update-profile-art.yml"
 
 permissions:
   contents: write

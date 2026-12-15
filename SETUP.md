@@ -14,7 +14,7 @@ This repository drives the animated GitHub profile rendered at **https://github.
 | `scripts/fetch_contributions.py` | Scrapes your public GitHub contribution calendar into `data/contributions.json` (no API token required) |
 | `scripts/render_heatmap_svg.py` | Renders the animated obsidian + brand-gradient `contrib-heatmap.svg` |
 | `scripts/make_project_cards.py` | Generates the 6 obsidian-glass SVG project cards inside `assets/cards/` |
-| `.github/workflows/update-profile-art.yml` | Runs daily at `00:45 UTC` (`06:15 AM SLST`) to auto-refresh `contrib-heatmap.svg` |
+| `.github/workflows/update-profile-art.yml` | Runs every 6 hours (at `:17`) and on pushes to `main` to auto-refresh `contrib-heatmap.svg` |
 
 ---
 

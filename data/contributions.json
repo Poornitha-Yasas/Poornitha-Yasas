@@ -1,6 +1,6 @@
 {
   "username": "Poornitha-Yasas",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-15",
   "days": [
     {
       "date": "2025-12-14",
@@ -1714,8 +1714,8 @@
     },
     {
       "date": "2026-11-21",
-      "level": 2,
-      "count": 3
+      "level": 4,
+      "count": 6
     },
     {
       "date": "2026-11-22",
@@ -1784,8 +1784,8 @@
     },
     {
       "date": "2026-12-05",
-      "level": 3,
-      "count": 4
+      "level": 4,
+      "count": 6
     },
     {
       "date": "2026-12-06",
@@ -1814,8 +1814,8 @@
     },
     {
       "date": "2026-12-11",
-      "level": 2,
-      "count": 3
+      "level": 1,
+      "count": 1
     },
     {
       "date": "2026-12-12",
@@ -1830,15 +1830,20 @@
     {
       "date": "2026-12-14",
       "level": 4,
-      "count": 6
+      "count": 39
+    },
+    {
+      "date": "2026-12-15",
+      "level": 2,
+      "count": 2
     }
   ],
-  "total": 23,
-  "current_streak": 2,
-  "longest_streak": 2,
+  "total": 61,
+  "current_streak": 3,
+  "longest_streak": 3,
   "best_day": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "level": 4,
-    "count": 7
+    "count": 39
   }
 }

@@ -400,8 +400,8 @@
 <rect x="766" y="74" width="11" height="11" rx="2.5" fill="#7c2294" fill-opacity="1" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="0.605s" fill="freeze"/><title>2 contributions on 2026-12-16</title></rect>
 <rect x="766" y="88" width="11" height="11" rx="2.5" fill="#C026D3" fill-opacity="1" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="0.616s" fill="freeze"/><title>4 contributions on 2026-12-17</title></rect>
 <rect x="766" y="102" width="11" height="11" rx="2.5" fill="#7c2294" fill-opacity="1" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="0.627s" fill="freeze"/><title>3 contributions on 2026-12-18</title></rect>
-<rect x="766" y="116" width="11" height="11" rx="2.5" fill="#161622" fill-opacity="1" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="0.638s" fill="freeze"/><title>0 contributions on 2026-12-19</title></rect>
-<text x="38" y="152" font-size="10.5" fill="#d4d4d8"><tspan font-weight="bold" fill="#FF6B6B">71</tspan><tspan fill="#71717a"> contributions (last 12m)  ·  </tspan><tspan fill="#71717a">Streak: </tspan><tspan font-weight="bold" fill="#E879F9">6d</tspan><tspan fill="#71717a">  ·  Best: </tspan><tspan font-weight="bold" fill="#818CF8">6d</tspan></text>
+<rect x="766" y="116" width="11" height="11" rx="2.5" fill="#3b1d5e" fill-opacity="1" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="0.638s" fill="freeze"/><title>1 contribution on 2026-12-19</title></rect>
+<text x="38" y="152" font-size="10.5" fill="#d4d4d8"><tspan font-weight="bold" fill="#FF6B6B">72</tspan><tspan fill="#71717a"> contributions (last 12m)  ·  </tspan><tspan fill="#71717a">Streak: </tspan><tspan font-weight="bold" fill="#E879F9">7d</tspan><tspan fill="#71717a">  ·  Best: </tspan><tspan font-weight="bold" fill="#818CF8">7d</tspan></text>
 <text x="670" y="152" font-size="9.5" fill="#71717a" text-anchor="end">Less</text>
 <rect x="676" y="143" width="11" height="11" rx="2.5" fill="#161622"/>
 <rect x="690" y="143" width="11" height="11" rx="2.5" fill="#3b1d5e"/>
